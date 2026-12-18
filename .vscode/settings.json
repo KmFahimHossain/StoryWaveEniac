@@ -1,0 +1,7 @@
+{
+  "antigravity.enableComments": false,
+  "markdown.validate.enabled": false,
+  "markdownlint.config": {
+    "default": false
+  }
+}
