@@ -1,4 +1,4 @@
-# Remotion Animated Story Pipeline
+# StoryWaveEniac — Remotion Animated Story Pipeline
 
 A clean, ready-to-use GitHub template for creating **cinematic 2D animated story videos (9–10 minutes)** with [Remotion](https://www.remotion.dev/) and an AI coding agent (Antigravity, Claude Code, Cursor, Codex, etc.).
 
@@ -34,8 +34,8 @@ Instead of building animations from scratch every time, this repo gives you a co
 
 ### 2. Clone & Install
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/KmFahimHossain/StoryWaveEniac.git
+cd StoryWaveEniac
 npm install
 npx remotion skills update
 ```
